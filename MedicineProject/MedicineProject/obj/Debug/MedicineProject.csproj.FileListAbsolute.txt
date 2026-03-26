@@ -1,0 +1,5 @@
+D:\projects2010\MedicineProject\MedicineProject\bin\MedicineProject.dll
+D:\projects2010\MedicineProject\MedicineProject\bin\MedicineProject.pdb
+D:\projects2010\MedicineProject\MedicineProject\obj\Debug\MedicineProject.csprojResolveAssemblyReference.cache
+D:\projects2010\MedicineProject\MedicineProject\obj\Debug\MedicineProject.dll
+D:\projects2010\MedicineProject\MedicineProject\obj\Debug\MedicineProject.pdb
